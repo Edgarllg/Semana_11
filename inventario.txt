@@ -1,0 +1,3 @@
+{"id": 12, "nombre": "papa", "cantidad": 5, "precio": 10.0}
+{"id": 4, "nombre": "tomate", "cantidad": 9, "precio": 12.0}
+{"id": 7, "nombre": "aguacate", "cantidad": 4, "precio": 14.0}
